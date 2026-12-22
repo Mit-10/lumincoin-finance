@@ -1,0 +1,18 @@
+<main class="login-page register-page">
+    <section class="login-card register-card" aria-labelledby="registerTitle">
+        <a class="login-brand" href="/" aria-label="Lumincoin Finance">
+            <img src="/src/static/images/Logo_2.png" alt="Lumincoin Finance">
+        </a>
+        <h1 id="registerTitle">Создайте аккаунт</h1>
+        <form class="login-form register-form">
+            <label class="login-field"><i class="bi bi-person" aria-hidden="true"></i><input type="text" name="firstName" autocomplete="given-name" placeholder="ФИО" aria-label="Имя" required></label>
+            <label class="login-field"><i class="bi bi-person" aria-hidden="true"></i><input type="text" name="lastName" autocomplete="family-name" placeholder="ФИО" aria-label="Фамилия" required></label>
+            <label class="login-field"><i class="bi bi-envelope" aria-hidden="true"></i><input type="email" name="email" autocomplete="email" placeholder="Электронная почта" aria-label="Электронная почта" required></label>
+            <label class="login-field"><i class="bi bi-lock" aria-hidden="true"></i><input type="password" name="password" autocomplete="new-password" placeholder="Пароль" aria-label="Пароль" required></label>
+            <label class="login-field"><i class="bi bi-lock" aria-hidden="true"></i><input type="password" name="passwordConfirm" autocomplete="new-password" placeholder="Подтверждение пароля" aria-label="Подтверждение пароля" required></label>
+            <button class="login-submit" type="submit">Создать аккаунт</button>
+        </form>
+        <p class="login-register">Уже есть аккаунт? <a href="/login">Войдите в систему</a></p>
+        <p class="login-message" aria-live="polite"></p>
+    </section>
+</main>

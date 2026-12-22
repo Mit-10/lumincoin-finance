@@ -1,0 +1,32 @@
+<section class="income-expenses section">
+    <h1>Доходы и расходы</h1>
+    <div class="transaction-actions">
+        <a class="btn btn-success" href="/transaction/create?type=income">Создать доход</a>
+        <a class="btn btn-danger" href="/transaction/create?type=expense">Создать расход</a>
+    </div>
+
+    <div class="period-bar" role="group" aria-label="Период">
+        <div class="btn-group period-presets" role="group" aria-label="Быстрый выбор периода">
+            <button class="btn btn-secondary active" data-period="today" aria-pressed="true">Сегодня</button>
+            <button class="btn btn-outline-secondary" data-period="week" aria-pressed="false">Неделя</button>
+            <button class="btn btn-outline-secondary" data-period="month" aria-pressed="false">Месяц</button>
+            <button class="btn btn-outline-secondary" data-period="year" aria-pressed="false">Год</button>
+            <button class="btn btn-outline-secondary" data-period="all" aria-pressed="false">Все</button>
+            <button class="btn btn-outline-secondary" data-period="interval" aria-pressed="false">Интервал</button>
+        </div>
+        <span class="date-control"><span>с</span><button class="date-picker-trigger" type="button" data-date-trigger="transactions-start">Дата</button><input id="transactions-start" class="period-date-native" type="date" aria-label="Дата начала"></span>
+        <span class="date-control"><span>по</span><button class="date-picker-trigger" type="button" data-date-trigger="transactions-end">Дата</button><input id="transactions-end" class="period-date-native" type="date" aria-label="Дата окончания"></span>
+    </div>
+
+    <div class="table-responsive transaction-table-wrap">
+        <table class="table transaction-table">
+            <thead><tr><th>№ операции</th><th>Тип</th><th>Категория</th><th>Сумма</th><th>Дата</th><th>Комментарий</th><th aria-label="Действия"></th></tr></thead>
+            <tbody>
+                <tr><td>1</td><td class="type-income">доход</td><td>зарплата</td><td>500$</td><td>11.09.2022</td><td></td><td class="row-actions"><button class="icon-action delete-action" type="button" aria-label="Удалить операцию" data-bs-toggle="modal" data-bs-target="#deleteTransactionModal"><i class="bi bi-trash3"></i></button><a class="icon-action edit-action" href="/transaction/create?edit=1" aria-label="Редактировать"><i class="bi bi-pencil"></i></a></td></tr>
+                <tr><td>2</td><td class="type-expense">расход</td><td>жильё</td><td>2 500$</td><td>12.09.2022</td><td></td><td class="row-actions"><button class="icon-action delete-action" type="button" aria-label="Удалить операцию" data-bs-toggle="modal" data-bs-target="#deleteTransactionModal"><i class="bi bi-trash3"></i></button><a class="icon-action edit-action" href="/transaction/create?edit=1" aria-label="Редактировать"><i class="bi bi-pencil"></i></a></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="modal fade" id="deleteTransactionModal" tabindex="-1" aria-labelledby="deleteTransactionTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-body text-center p-4"><p id="deleteTransactionTitle">Вы действительно хотите удалить операцию?</p><div class="d-flex justify-content-center gap-2"><button type="button" class="btn btn-success confirm-delete">Да, удалить</button><button type="button" class="btn btn-danger" data-bs-dismiss="modal">Не удалять</button></div></div></div></div></div>
+</section>

@@ -1,0 +1,27 @@
+<section class="dashboard section">
+    <div class="dashboard-heading">
+        <h1>Главная</h1>
+    </div>
+    <div class="period-bar dashboard-period-bar" role="group" aria-label="Период">
+        <div class="btn-group period-presets" role="group" aria-label="Быстрый выбор периода">
+            <button class="btn btn-secondary active" data-period="today" aria-pressed="true">Сегодня</button>
+            <button class="btn btn-outline-secondary" data-period="week" aria-pressed="false">Неделя</button>
+            <button class="btn btn-outline-secondary" data-period="month" aria-pressed="false">Месяц</button>
+            <button class="btn btn-outline-secondary" data-period="year" aria-pressed="false">Год</button>
+            <button class="btn btn-outline-secondary" data-period="all" aria-pressed="false">Все</button>
+            <button class="btn btn-outline-secondary" data-period="interval" aria-pressed="false">Интервал</button>
+        </div>
+        <span class="date-control"><span>с</span><button class="date-picker-trigger" type="button" data-date-trigger="dashboard-start">Дата</button><input id="dashboard-start" class="period-date-native" type="date" aria-label="Дата начала"></span>
+        <span class="date-control"><span>по</span><button class="date-picker-trigger" type="button" data-date-trigger="dashboard-end">Дата</button><input id="dashboard-end" class="period-date-native" type="date" aria-label="Дата окончания"></span>
+    </div>
+
+    <div class="charts-row me-auto">
+        <div class="pie-chart-wrap">
+            <canvas id="incomePieChart"></canvas>
+        </div>
+        <div class="charts-divider"></div>
+        <div class="pie-chart-wrap">
+            <canvas id="expensePieChart"></canvas>
+        </div>
+    </div>
+</section>

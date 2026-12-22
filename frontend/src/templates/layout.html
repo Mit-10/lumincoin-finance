@@ -1,0 +1,62 @@
+<div class="wrapper">
+
+    <main class="d-flex flex-nowrap ">
+        <div class="d-flex flex-column flex-shrink-0 border-end">
+
+            <div class="border-bottom px-3 mb-5">
+                <a href="/" class="logo-block d-flex align-items-center justify-content-center link-dark text-decoration-none">
+                    <img src="/src/static/images/Logo.png" alt="Logo">
+                </a>
+            </div>
+            <ul class="nav nav-pills flex-column align-items-center justify-content-center mb-auto px-3">
+                <li class="nav-item menu-item">
+                    <a href="/" class="nav-link small sidebar-link" data-home-link>
+                        <i class="bi bi-house me-2"></i>Главная
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="/income-expenses" class="nav-link link-dark small sidebar-link" data-expenses-link>
+                        <i class="bi bi-cash-coin me-2"></i>Доходы &amp; Расходы
+                    </a>
+                </li>
+                <li class="menu-item categories-menu">
+                    <a class="categories-menu-toggle d-flex justify-content-between align-items-center text-decoration-none"
+                       data-bs-toggle="collapse"
+                       href="#categoriesMenu"
+                       role="button"
+                       aria-expanded="false"
+                       aria-controls="categoriesMenu">
+                        <span>Категории</span>
+                        <i class="bi bi-chevron-right categories-menu-chevron" aria-hidden="true"></i>
+                    </a>
+                    <ul class="collapse list-unstyled mb-0" id="categoriesMenu">
+                        <li>
+                            <a href="/income-categories" data-income-categories-link
+                               class="categories-menu-link d-flex align-items-center text-decoration-none">Доходы</a>
+                        </li>
+                        <li>
+                            <a href="/expense-categories" data-expense-categories-link
+                               class="categories-menu-link d-flex align-items-center text-decoration-none">Расходы</a>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+            <div class="balance d-flex px-3 mb-2">
+                Баланс:<span class="text-primary px-2">500 $</span>
+            </div>
+            <div class="dropdown border-top px-3 menu-user">
+                <a href="#" class="d-flex align-items-center link-dark text-decoration-none dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                    <span class="d-inline-flex align-items-center justify-content-center bg-light text-secondary rounded-circle me-2" style="width:32px;height:32px;">
+                        <svg class="bi bi-person" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0m4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4m-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10s-3.516.68-4.168 1.332c-.678.678-.83 1.418-.832 1.664z"/></svg>
+                    </span>
+                    <span class="fw-semibold">Миша Мишин</span>
+                </a>
+                <ul class="dropdown-menu text-small shadow"><li><a class="dropdown-item" href="#">Выход</a></li></ul>
+            </div>
+        </div>
+        <div id="content-layout" class="flex-grow-1 p-4 overflow-auto">
+            <!-- Сюда рендерятся страницы SPA -->
+        </div>
+    </main>
+
+</div>

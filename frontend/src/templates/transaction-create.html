@@ -1,0 +1,16 @@
+<section class="transaction-create section">
+    <h1>Создание дохода/расхода</h1>
+    <form class="transaction-create-form">
+        <label class="visually-hidden" for="transactionType">Тип операции</label>
+        <select class="form-select" id="transactionType" name="type" required><option value="">Тип...</option><option value="income">Доход</option><option value="expense">Расход</option></select>
+        <label class="visually-hidden" for="transactionCategory">Категория</label>
+        <select class="form-select" id="transactionCategory" name="category" required><option value="">Категория...</option></select>
+        <label class="visually-hidden" for="transactionAmount">Сумма</label>
+        <input class="form-control" id="transactionAmount" name="amount" type="number" min="1" placeholder="Сумма..." required>
+        <label class="visually-hidden" for="transactionDate">Дата</label>
+        <input class="form-control" id="transactionDate" name="date" type="date" required>
+        <label class="visually-hidden" for="transactionComment">Комментарий</label>
+        <input class="form-control" id="transactionComment" name="comment" type="text" placeholder="Комментарий...">
+        <div class="transaction-create-actions"><button class="btn btn-success" type="submit">Создать</button><a class="btn btn-danger" href="/income-expenses">Отмена</a></div>
+    </form>
+</section>

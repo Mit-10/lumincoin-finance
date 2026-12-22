@@ -1,0 +1,13 @@
+<section class="income-categories section" data-category-kind="income">
+    <h1>Доходы</h1>
+    <div class="income-category-grid">
+        <article class="income-category-card"><h2>Депозиты</h2><div class="income-category-actions"><button class="btn btn-primary edit-category" type="button">Редактировать</button><button class="btn btn-danger delete-category" type="button" data-bs-toggle="modal" data-bs-target="#deleteIncomeCategoryModal">Удалить</button></div></article>
+        <article class="income-category-card"><h2>Зарплата</h2><div class="income-category-actions"><button class="btn btn-primary edit-category" type="button">Редактировать</button><button class="btn btn-danger delete-category" type="button" data-bs-toggle="modal" data-bs-target="#deleteIncomeCategoryModal">Удалить</button></div></article>
+        <article class="income-category-card"><h2>Сбережения</h2><div class="income-category-actions"><button class="btn btn-primary edit-category" type="button">Редактировать</button><button class="btn btn-danger delete-category" type="button" data-bs-toggle="modal" data-bs-target="#deleteIncomeCategoryModal">Удалить</button></div></article>
+        <article class="income-category-card"><h2>Инвестиции</h2><div class="income-category-actions"><button class="btn btn-primary edit-category" type="button">Редактировать</button><button class="btn btn-danger delete-category" type="button" data-bs-toggle="modal" data-bs-target="#deleteIncomeCategoryModal">Удалить</button></div></article>
+        <a class="income-category-card add-category" href="/income-categories/create" aria-label="Добавить категорию"><span>+</span></a>
+    </div>
+
+    <div class="modal fade category-delete-modal" id="deleteIncomeCategoryModal" tabindex="-1" aria-labelledby="deleteIncomeCategoryTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content category-confirm"><div class="modal-body"><p id="deleteIncomeCategoryTitle">Вы действительно хотите удалить категорию?<br>Связанные доходы останутся без категории.</p><div class="d-flex justify-content-center gap-2"><button type="button" class="btn btn-success confirm-category-delete">Да, удалить</button><button type="button" class="btn btn-danger" data-bs-dismiss="modal">Не удалять</button></div></div></div></div></div>
+
+</section>

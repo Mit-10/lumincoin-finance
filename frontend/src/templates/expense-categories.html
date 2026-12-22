@@ -1,0 +1,11 @@
+<section class="income-categories expense-categories section" data-category-kind="expense">
+    <h1>Расходы</h1>
+    <div class="income-category-grid">
+        <article class="income-category-card"><h2>Еда</h2><div class="income-category-actions"><button class="btn btn-primary edit-category" type="button">Редактировать</button><button class="btn btn-danger delete-category" type="button" data-bs-toggle="modal" data-bs-target="#deleteExpenseCategoryModal">Удалить</button></div></article>
+        <article class="income-category-card"><h2>Жильё</h2><div class="income-category-actions"><button class="btn btn-primary edit-category" type="button">Редактировать</button><button class="btn btn-danger delete-category" type="button" data-bs-toggle="modal" data-bs-target="#deleteExpenseCategoryModal">Удалить</button></div></article>
+        <article class="income-category-card"><h2>Здоровье</h2><div class="income-category-actions"><button class="btn btn-primary edit-category" type="button">Редактировать</button><button class="btn btn-danger delete-category" type="button" data-bs-toggle="modal" data-bs-target="#deleteExpenseCategoryModal">Удалить</button></div></article>
+        <article class="income-category-card"><h2>Кафе</h2><div class="income-category-actions"><button class="btn btn-primary edit-category" type="button">Редактировать</button><button class="btn btn-danger delete-category" type="button" data-bs-toggle="modal" data-bs-target="#deleteExpenseCategoryModal">Удалить</button></div></article>
+        <a class="income-category-card add-category" href="/expense-categories/create" aria-label="Добавить категорию расхода"><span>+</span></a>
+    </div>
+    <div class="modal fade" id="deleteExpenseCategoryModal" tabindex="-1" aria-labelledby="deleteExpenseCategoryTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-body text-center p-4"><p id="deleteExpenseCategoryTitle">Вы действительно хотите удалить категорию?<br>Связанные расходы останутся без категории.</p><div class="d-flex justify-content-center gap-2"><button type="button" class="btn btn-success confirm-category-delete">Да, удалить</button><button type="button" class="btn btn-danger" data-bs-dismiss="modal">Не удалять</button></div></div></div></div></div>
+</section>

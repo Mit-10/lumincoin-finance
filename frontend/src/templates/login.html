@@ -1,0 +1,16 @@
+<main class="login-page">
+    <section class="login-card" aria-labelledby="loginTitle">
+        <a class="login-brand" href="/" aria-label="Lumincoin Finance">
+            <img src="/src/static/images/Logo_2.png" alt="Lumincoin Finance">
+        </a>
+        <h1 id="loginTitle">Вход</h1>
+        <form class="login-form">
+            <label class="login-field"><i class="bi bi-envelope" aria-hidden="true"></i><input type="email" name="email" autocomplete="email" placeholder="Электронная почта" aria-label="Электронная почта" required></label>
+            <label class="login-field"><i class="bi bi-lock" aria-hidden="true"></i><input type="password" name="password" autocomplete="current-password" placeholder="Пароль" aria-label="Пароль" required><button class="password-toggle" type="button" aria-label="Показать пароль"><i class="bi bi-eye" aria-hidden="true"></i></button></label>
+            <label class="remember-field"><input type="checkbox" name="remember"><span>Запомнить меня</span></label>
+            <button class="login-submit" type="submit">Войти</button>
+        </form>
+        <p class="login-register">Ещё нет аккаунта? <a href="/register">Пройдите регистрацию</a></p>
+        <p class="login-message" aria-live="polite"></p>
+    </section>
+</main>
